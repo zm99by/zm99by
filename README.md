@@ -5,7 +5,7 @@ Linux at heart · Google Cloud first · Kubernetes · Terraform · Kraków / Rem
 
 I build cloud platforms that teams can ship on without thinking about infrastructure, and I help engineers grow into DevOps.
 
-<img src="https://skillicons.dev/icons?i=linux,gcp,aws,kubernetes,docker,terraform,ansible,githubactions,jenkins,prometheus,grafana,kafka,bash,py,go&perline=15" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=linux,gcp,kubernetes,docker,terraform,ansible,githubactions,jenkins,prometheus,grafana,kafka,bash,py&perline=13" alt="Tech stack" />
 
 ## Leadership & focus
 
