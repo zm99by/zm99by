@@ -26,7 +26,6 @@ I build cloud platforms that teams can ship on without thinking about infrastruc
 | [jenkins-gke](https://github.com/zm99by/jenkins-gke) | CI platform on GKE, fully provisioned with Terraform |
 | [external_http_lb_mig_backend](https://github.com/zm99by/external_http_lb_mig_backend) | GCP Application Load Balancer with managed instance groups |
 | [argocd-apps](https://github.com/zm99by/argocd-apps) | GitOps delivery with Argo CD |
-| [rest_web_service](https://github.com/zm99by/rest_web_service) | Go service built to understand what we deploy, from the inside |
 | [yav-and-nava](https://github.com/zm99by/yav-and-nava) | Card game on Belarusian mythology, run like a real product |
 
 ## Now
