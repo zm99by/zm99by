@@ -1,7 +1,7 @@
 # Uladzimir Sakhonchyk
 
 **Senior DevOps Engineer @ EPAM** → growing into **DevOps / Platform Lead**<br>
-Linux at heart · Google Cloud · Kubernetes · Terraform · Kraków / Remote
+Linux at heart · Google Cloud first · Kubernetes · Terraform · Kraków / Remote
 
 I build cloud platforms that teams can ship on without thinking about infrastructure, and I help engineers grow into DevOps.
 
@@ -11,8 +11,13 @@ I build cloud platforms that teams can ship on without thinking about infrastruc
 
 - **Mentoring:** mentored up to 20 engineers at EPAM DevOps Lab
 - **Delivery:** optimized a CI/CD pipeline down to under 5 minutes from commit to deploy
-- **Platform:** GKE, Terraform and GitOps foundations on Google Cloud
+- **Google Cloud:** my main focus. Certified Professional Cloud DevOps Engineer and Associate Cloud Engineer; GKE, Terraform and GitOps foundations
 - **AI-native DevOps:** exploring LLMs and MCP for infrastructure automation
+
+## Certifications
+
+<a href="https://cloud.google.com/learn/certification/cloud-devops-engineer"><img src="https://img.shields.io/badge/Google_Cloud-Professional_Cloud_DevOps_Engineer-4285F4?logo=googlecloud&logoColor=white" alt="Google Cloud Professional Cloud DevOps Engineer"></a>
+<a href="https://cloud.google.com/learn/certification/cloud-engineer"><img src="https://img.shields.io/badge/Google_Cloud-Associate_Cloud_Engineer-34A853?logo=googlecloud&logoColor=white" alt="Google Cloud Associate Cloud Engineer"></a>
 
 ## Featured
 
