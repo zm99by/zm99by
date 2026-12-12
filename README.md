@@ -1,60 +1,40 @@
-## Hi there 👋 :)
+# Uladzimir Sakhonchyk
 
-<p align="center">
-  I'm <b>Uladzimir Sakhonchyk</b>, a Senior Systems Engineer specializing in Cloud & DevOps with a passion for scalable solutions ☁️
-</p>
+**Senior DevOps Engineer @ EPAM** → growing into **DevOps / Platform Lead**
+Linux at heart · Google Cloud · Kubernetes · Terraform · Kraków / Remote
 
----
-<p align="center">
-  <img src="https://raw.githubusercontent.com/zm99by/zm99by/output/github-metrics.svg" alt="GitHub Metrics">
-  <br><br>
-  <img src="https://raw.githubusercontent.com/zm99by/zm99by/output/github-contribution-grid-snake.svg" alt="GitHub Snake" width="100%">
-</p>
+I build cloud platforms that teams can ship on without thinking about infrastructure,
+and I help engineers grow into DevOps.
 
-🔭 **I’m currently working on**  
-- An **online educational platform** built with Telegram WebApp, leveraging GCP and Docker for CI/CD and deployment.  
-- Scalable cloud infrastructure projects using **Terraform**, **Kubernetes**, and **Google BigQuery**.
+<img src="https://skillicons.dev/icons?i=linux,gcp,aws,kubernetes,docker,terraform,ansible,githubactions,jenkins,prometheus,grafana,kafka,bash,py,go&perline=15" alt="Tech stack" />
 
-🌱 **I’m currently learning**  
-- Advanced **Google Cloud Workflows** and **Cloud Endpoints** for microservices orchestration.
-- Deepening my expertise in **Python** for automation and data pipelines.
+## Leadership & focus
 
-👯 **I’m looking to collaborate on**  
-- Open-source **DevOps tools** or **cloud-native projects** involving GCP, AWS, or Kubernetes.
-- Educational platforms with innovative UI/UX and cloud integration.
+- **Mentoring:** mentored up to 20 engineers at EPAM DevOps Lab
+- **Delivery:** optimized a CI/CD pipeline down to under 5 minutes from commit to deploy
+- **Platform:** GKE, Terraform and GitOps foundations on Google Cloud
+- **AI-native DevOps:** exploring LLMs and MCP for infrastructure automation
 
-🤔 **I’m looking for help with**  
-- Optimizing **GitHub Actions** workflows for complex CI/CD pipelines.
-- Exploring **Telegram Bot API** integrations for enhanced WebApp functionality.
+## Featured
 
-💬 **Ask me about**  
-- **CI/CD best practices**, **containerization**, or **GCP architecture**.
-- My experience mentoring DevOps teams at **EPAM Lab**.
+| Project | Why it matters |
+|---|---|
+| [jenkins-gke](https://github.com/zm99by/jenkins-gke) | CI platform on GKE, fully provisioned with Terraform |
+| [external_http_lb_mig_backend](https://github.com/zm99by/external_http_lb_mig_backend) | GCP Application Load Balancer with managed instance groups |
+| [argocd-apps](https://github.com/zm99by/argocd-apps) | GitOps delivery with Argo CD |
+| [rest_web_service](https://github.com/zm99by/rest_web_service) | Go service built to understand what we deploy, from the inside |
+| [yav-and-nava](https://github.com/zm99by/yav-and-nava) | Card game on Belarusian mythology, run like a real product |
 
-📫 **How to reach me**  
-- 📧 Email: zm99by@gmail.com  
-- 💼 LinkedIn: [uladzimir-sakhonchyk](https://linkedin.com/in/uladzimir-sakhonchyk-917a4bb9)  
-- 🐙 GitHub: [zm99by](https://github.com/zm99by)  
-- 🌍 Location: Kraków, Poland / Remote
+## Now
 
-⚡ **Fun fact**  
-- I once optimized a CI/CD pipeline to deploy in under 5 minutes, fueled by coffee and a love for automation! ☕
----
+- 🤖 Learning **AI**: LLMs, agents, MCP
+- 🎴 Building **Yav & Nava**, a card game on Belarusian mythology: Python, tests, CI, GCP
+- 🐧 Still the person who opens a terminal first
 
-### 🛠 My Skills
-<p>
-  <img src="https://img.shields.io/badge/-GCP-4285F4?logo=google-cloud&logoColor=white" alt="GCP">
-  <img src="https://img.shields.io/badge/-AWS-232F3E?logo=amazon-aws&logoColor=white" alt="AWS">
-  <img src="https://img.shields.io/badge/-Kubernetes-326CE5?logo=kubernetes&logoColor=white" alt="Kubernetes">
-  <img src="https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/-Terraform-623CE4?logo=terraform&logoColor=white" alt="Terraform">
-  <img src="https://img.shields.io/badge/-Jenkins-D24939?logo=jenkins&logoColor=white" alt="Jenkins">
-</p>
-- **CI/CD**: Jenkins, GitHub Actions, GitLab CI, Google Cloud Build  
-- **Containerization**: Docker, Kubernetes, GKE  
-- **IaC**: Terraform, Ansible, Packer  
-- **Monitoring**: Prometheus, Grafana, Google Cloud Monitoring  
-- **Data**: Apache Kafka, Google BigQuery, Google Dataflow  
-- **Automation**: Bash, Python, UNIX Shell  
+## Contact
+
+[LinkedIn](https://linkedin.com/in/uladzimir-sakhonchyk-917a4bb9) · zm99by@gmail.com
 
 ---
+
+<img src="https://raw.githubusercontent.com/zm99by/zm99by/output/github-contribution-grid-snake.svg" alt="Contribution snake" width="100%">
